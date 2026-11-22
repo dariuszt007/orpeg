@@ -618,7 +618,7 @@
   {
     "id": "9b065df1-abbc-47ca-9ad9-f11502c96eec",
     "subjectId": "c864f720-d494-49ec-acb3-5298c9d3d774",
-    "start": "2026-12-04T12:30:00.000Z",
+    "start": "2026-12-01T13:00:00.000Z",
     "timeZone": "Asia/Tokyo",
     "schoolYear": "2026-2027",
     "grade": 5,
@@ -1043,6 +1043,20 @@
     "schoolYear": "2026-2027",
     "grade": 5,
     "attendance": "present",
+    "alarms": [
+      5
+    ],
+    "note": "",
+    "uid": ""
+  },
+  {
+    "id": "8981a0f7-db04-4e76-9a59-d2b2edf2bbbd",
+    "subjectId": "792735be-2d14-4a7b-89ee-c8fbbbc74a6a",
+    "start": "2026-12-05T08:00:00.000Z",
+    "timeZone": "Asia/Tokyo",
+    "schoolYear": "2026-2027",
+    "grade": 5,
+    "attendance": "unknown",
     "alarms": [
       5
     ],

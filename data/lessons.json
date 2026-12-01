@@ -1076,5 +1076,19 @@
     ],
     "note": "",
     "uid": ""
+  },
+  {
+    "id": "8d98f5e1-4cc1-48aa-9a92-0d843b667edf",
+    "subjectId": "e4fa603f-1f71-4478-86b9-74872729cc9f",
+    "start": "2026-12-05T10:00:00.000Z",
+    "timeZone": "Asia/Tokyo",
+    "schoolYear": "2026-2027",
+    "grade": 5,
+    "attendance": "unknown",
+    "alarms": [
+      5
+    ],
+    "note": "",
+    "uid": ""
   }
 ]
